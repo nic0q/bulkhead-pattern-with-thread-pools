@@ -1,0 +1,5 @@
+spring:
+  application:
+    name: bulkhead
+  profiles:
+    active: no-bulkhead
